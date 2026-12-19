@@ -1,14 +1,14 @@
-![MintPaw Games — Little paws. Big adventures.](https://raw.githubusercontent.com/MintPawGames/.github/main/profile/mintpaw.png)
+![MintPaw Games: маленькие лапки, большие приключения](https://raw.githubusercontent.com/MintPawGames/.github/main/profile/mintpaw.png)
 
-MintPaw Games is a one-person indie studio. My first game started as a graduation project, with a spaceship, a field of asteroids and one question. How long can you keep flying?
+Я делаю игры под именем MintPaw Games. Моя первая игра выросла из дипломного проекта: космический корабль, поле астероидов и один вопрос. Как долго ты продержишься?
 
 ## Orbital Limit
 
-Cut the thrust and your ship keeps drifting. Turn to fire while you slide past an asteroid, then decide whether to risk a detour for a repair pickup. Each wave is another chance to beat your best score.
+Отпускаешь тягу, а корабль продолжает лететь по инерции. Уворачивайся от астероидов, разворачивайся на ходу, чтобы выстрелить, и решай, стоит ли рисковать ради ремкомплекта. Каждая волна даёт шанс побить свой рекорд.
 
-**Windows** · Keyboard controls · [Download from GitHub Releases](https://github.com/SoleTurtle9/Orbital_Limit/releases)  
-**Android** · Touch controls · In testing
+**Windows** · Управление с клавиатуры · [Скачать игру на GitHub](https://github.com/SoleTurtle9/Orbital_Limit/releases)  
+**Android** · Сенсорное управление · Пока тестирую
 
-![Orbital Limit running on a Samsung Galaxy A12 with touch controls](https://raw.githubusercontent.com/MintPawGames/.github/main/profile/orbital-limit.png)
+![Orbital Limit на Samsung Galaxy A12: экран с сенсорными кнопками](https://raw.githubusercontent.com/MintPawGames/.github/main/profile/orbital-limit.png)
 
-[Source code](https://github.com/SoleTurtle9/Orbital_Limit) · [Report a bug](https://github.com/SoleTurtle9/Orbital_Limit/issues) · [Contact MintPaw Games](mailto:mintpawgames@gmail.com)
+[Исходный код](https://github.com/SoleTurtle9/Orbital_Limit) · [Сообщить об ошибке](https://github.com/SoleTurtle9/Orbital_Limit/issues) · [Написать MintPaw Games](mailto:mintpawgames@gmail.com)
